@@ -116,7 +116,7 @@ function App() {
 
       <Routes>
         {/* из App.js передаем данные в HomePage с помощью props, props - это объект с даными */}
-        <Route path="/" element={<HomePage courses={courses} />} />
+        <Route path="/" element={<HomePage courses={newCourses} />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/aboutUs" element={<AboutPage />} />
         <Route path="/course/:id" element={<SingelPage />} />

@@ -3,10 +3,34 @@
     {
       "name": "HTML",
       "duration": 3,
-      "descr": "Html - its good",
+      "descr": "Изучение структуры веб-страниц",
       "time": 2,
       "id": 1,
       "status": "finish"
+    },
+    {
+      "name": "CSS",
+      "duration": 4,
+      "descr": "Стилизация и оформление веб-страниц",
+      "time": 2,
+      "id": 2,
+      "status": "finish"
+    },
+    {
+      "name": "JS",
+      "duration": 6,
+      "descr": "Изучение основ JavaScript",
+      "time": 3,
+      "id": 3,
+      "status": "process"
+    },
+    {
+      "name": "React",
+      "duration": 5,
+      "descr": "Создание веб-приложений на React",
+      "time": 3,
+      "id": 4,
+      "status": "process"
     }
   ]
 }
